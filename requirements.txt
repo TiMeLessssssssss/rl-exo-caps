@@ -1,0 +1,10 @@
+# What the starter itself needs. Add what your project needs, then record the exact versions you used with
+#   pip freeze > requirements-lock.txt
+# and name that file in the README.
+numpy>=1.24
+matplotlib>=3.7
+pyyaml>=6.0
+torch
+gymnasium[mujoco]
+stable-baselines3[extra]
+rl_zoo3

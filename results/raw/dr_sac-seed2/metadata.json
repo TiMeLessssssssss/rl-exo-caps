@@ -1,0 +1,27 @@
+{
+  "run_id": "dr_sac-seed2",
+  "name": "dr_sac",
+  "label": "DR-SAC (sigma=0.05)",
+  "seed": 2,
+  "config_file": "configs/dr_sac.yaml",
+  "started": "2026-12-04T21:43:03+00:00",
+  "git_commit": "not a git repository",
+  "versions": {
+    "python": "3.11.18",
+    "numpy": "2.4.6",
+    "yaml": "6.0.4",
+    "torch": "2.14.1+cu126",
+    "gymnasium": "1.4.0",
+    "stable_baselines3": "2.9.2",
+    "mujoco": "4.1.0"
+  },
+  "hardware": {
+    "platform": "Windows-10-10.0.22631-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "cpu_count": 20,
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU"
+  },
+  "status": "completed",
+  "finished": "2026-12-04T23:12:02+00:00",
+  "wall_clock_seconds": 5336.7
+}
