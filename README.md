@@ -57,6 +57,7 @@ Measured on a single Windows 11 laptop (Intel Core i7-12700H, 32 GB RAM, NVIDIA 
 - `CAPS-SAC` ($\lambda=0.5$): mean **116.8 min** per seed (9.73 h for 5 seeds)
 - `CAPS-SAC` ($\lambda=2.0$ pilot, $n=1$): **111.3 min**
 - Total training compute across all 16 completed runs: **26.76 hours**; outdoor batch evaluation (`eval_outdoor_all.py`) takes **~4 minutes**.
+- **Version-tracking note**: The 16 training runs in `results/raw/` were executed locally before Git initialization (`git init`), so `metadata.json` records `"git_commit": "not a git repository"`. Each run's exact hyperparameters are preserved in its `config.yaml`, matching the final code under tag `v1.1-submission`.
 
 ## Regenerating the figures and tables
 
